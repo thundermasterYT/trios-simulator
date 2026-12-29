@@ -1,5 +1,5 @@
 import math
-import streamlist as st
+import streamlit as st
 #1 LANGUAGE SELECTION BUTTONS
 lang_choice=st.radio("Language / Langue / اللغة" , ["English" , "Français", "العربية"], horizontal=True)
 lang_map={"English" : "en" , "Français" : "fr" , "العربية" : "ar"}
