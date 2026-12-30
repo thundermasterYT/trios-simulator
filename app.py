@@ -1,11 +1,12 @@
 import math
 import streamlit as st
+st.set_page_config(page_title="TRIOS")
 #1 LANGUAGE SELECTION BUTTONS
 lang_choice=st.radio("Language / Langue / اللغة" , ["English" , "Français", "العربية"], horizontal=True)
 lang_map={"English" : "en" , "Français" : "fr" , "العربية" : "ar"}
 lang=lang_map[lang_choice]
 if lang=="ar":
-  st.markdown('<style>.stApp {direction: rtl; text-align: right;}</style>' , unsafe_allow_html=True)
+  st.markdown('<style>html, body, .stApp, [data-testid="stAppViewContainer"] {direction: rtl ; text-align: right; } .stApp input[type="range"] {direction: ltr; } </style>', unsafe_allow_html=True)
 #2 TEXT DICTIONARY
 ui={
   "en" : {
@@ -38,7 +39,7 @@ ui={
 }
 st.title(ui[lang]["title"])
 #3 INTERACTIVE SLIDERS
-r=st.slider(ui[lang]["r_label"],min_value=100, max_value=1000, value=500, step=10)
+r=st.slider(ui[lang]["r_label"],min_value=200, max_value=1000, value=500, step=10)
 v=st.slider(ui[lang]["v_label"],min_value=10, max_value=120, value=70, step=1)
 
 #4 AP PHYSICS 1 ENGINE
@@ -47,8 +48,10 @@ period=(2*math.pi*r)/v
 rpm=60/period
 
 #5 DISPLAY METRICS AND SAFETY ALERT
-st.metric(ui[lang]["grav"],f"{round(a_c,2)}m/s^2({round(a_c/9.8,2)}g)")
-st.metric(ui[lang]["rpm"],f"{round(rpm,2)} RPM")
+va="\u2066" + f"{rpound(a_c,2)} m/s\u00b2 ({round(a_c/9.8,2)} g)" + "\u2069"
+vr="\u2066" + f"{round(rpm,2)} RPM" + "\u2069"
+st.metric(ui[lang]["grav"], va)
+st.metric(ui[lang]["rpm"], vr)
 if 8.8<=a_c<=10.8 and rpm<=2.0:
   st.success(ui[lang]["safe"])
 else:
