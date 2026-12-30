@@ -48,7 +48,7 @@ period=(2*math.pi*r)/v
 rpm=60/period
 
 #5 DISPLAY METRICS AND SAFETY ALERT
-va="\u2066" + f"{rpound(a_c,2)} m/s\u00b2 ({round(a_c/9.8,2)} g)" + "\u2069"
+va="\u2066" + f"{round(a_c,2)} m/s\u00b2 ({round(a_c/9.8,2)} g)" + "\u2069"
 vr="\u2066" + f"{round(rpm,2)} RPM" + "\u2069"
 st.metric(ui[lang]["grav"], va)
 st.metric(ui[lang]["rpm"], vr)
