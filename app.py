@@ -4,6 +4,8 @@ import streamlit as st
 lang_choice=st.radio("Language / Langue / اللغة" , ["English" , "Français", "العربية"], horizontal=True)
 lang_map={"English" : "en" , "Français" : "fr" , "العربية" : "ar"}
 lang=lang_map[lang_choice]
+if lang=="ar":
+  st.markdown('<style>.stApp {direction: rtl; text-align: right;}</style>' , unsafe_allow_html=True)
 #2 TEXT DICTIONARY
 ui={
   "en" : {
