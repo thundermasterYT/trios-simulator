@@ -39,7 +39,7 @@ ui={
 }
 st.title(ui[lang]["title"])
 #3 INTERACTIVE SLIDERS
-r=st.slider(ui[lang]["r_label"],min_value=200, max_value=1000, value=500, step=10)
+r=st.slider(ui[lang]["r_label"],min_value=210, max_value=1000, value=500, step=10)
 v=st.slider(ui[lang]["v_label"],min_value=10, max_value=120, value=70, step=1)
 
 #4 AP PHYSICS 1 ENGINE
