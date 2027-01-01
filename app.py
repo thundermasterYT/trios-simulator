@@ -6,7 +6,7 @@ lang_choice=st.radio("Language / Langue / اللغة" , ["English" , "Français"
 lang_map={"English" : "en" , "Français" : "fr" , "العربية" : "ar"}
 lang=lang_map[lang_choice]
 if lang=="ar":
-  st.markdown('<style>html, body, .stApp, [data-testid="stAppViewContainer"] {direction: rtl ; text-align: right; } .stApp input[type="range"] {direction: ltr; } </style>', unsafe_allow_html=True)
+  st.markdown('<style>html, body, .stApp, [data-testid="stAppViewContainer"] {direction: rtl ; text-align: right; } [data-testid="stSlider"], [data-testid="stSlider"] div {direction: ltr !important:} </style>', unsafe_allow_html=True)
 #2 TEXT DICTIONARY
 ui={
   "en" : {
@@ -56,4 +56,5 @@ if 8.8<=a_c<=10.8 and rpm<=2.0:
   st.success(ui[lang]["safe"])
 else:
   st.error(ui[lang]["danger"])        
-             
+st.markdown("---")
+st.markdown("![Visitor Count](https://laobi.icu)")
