@@ -57,4 +57,4 @@ if 8.8<=a_c<=10.8 and rpm<=2.0:
 else:
   st.error(ui[lang]["danger"])        
 st.markdown("---")
-st.markdown("![Visitor Count](https://laobi.icu)")
+st.markdown("![Hits](https://hits.sh)")
