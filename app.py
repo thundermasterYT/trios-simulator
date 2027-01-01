@@ -57,4 +57,4 @@ if 8.8<=a_c<=10.8 and rpm<=2.0:
 else:
   st.error(ui[lang]["danger"])        
 st.markdown("---")
-st.markdown("![Hits](https://hits.sh/thundermasterYT/trios-simulator.svg)")
+st.markdown("![Hits](https://hits.sh/trios-simulator-e7ztamr28mptnbmnemxzjb.streamlit.app/.svg)")
